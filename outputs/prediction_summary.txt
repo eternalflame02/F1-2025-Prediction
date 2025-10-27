@@ -1,0 +1,28 @@
+================================================================================
+                    F1 2025 PREDICTION SUMMARY REPORT
+================================================================================
+
+MODEL PERFORMANCE:
+--------------------------------------------------------------------------------
+Best Classification Model: Logistic Regression
+  - Accuracy: 95.35%
+  - F1-Score: 42.86%
+
+PREDICTED RACE WINNERS:
+--------------------------------------------------------------------------------
+Brazil GP           : Max Verstappen       (Probability: 65.52%)
+Las Vegas GP        : Max Verstappen       (Probability: 65.52%)
+Qatar GP            : Max Verstappen       (Probability: 65.52%)
+Abu Dhabi GP        : Max Verstappen       (Probability: 65.52%)
+
+CHAMPIONSHIP PREDICTION:
+--------------------------------------------------------------------------------
+Predicted Champion: Lando Norris
+Predicted Final Points: 389
+
+Top 3 Final Standings:
+  1. Lando Norris         - 389 points
+  2. Oscar Piastri        - 385 points
+  3. Max Verstappen       - 384 points
+
+================================================================================

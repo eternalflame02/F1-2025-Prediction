@@ -11,12 +11,9 @@ ENV/
 # Jupyter Notebooks
 .ipynb_checkpoints/
 
-# Data and outputs
+# Data 
 /data/
-/outputs/
-*.csv
-*.png
-*.txt
+
 
 # VS Code
 .vscode/

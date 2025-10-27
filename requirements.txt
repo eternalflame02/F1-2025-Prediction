@@ -1,0 +1,24 @@
+# Core Data Science Libraries
+pandas==2.1.4
+numpy==1.26.2
+
+# Machine Learning
+scikit-learn==1.3.2
+xgboost==2.0.3
+
+# Data Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Data Downloading & Processing
+requests==2.31.0
+
+# Jupyter Notebook (optional)
+jupyter==1.0.0
+ipykernel==6.27.1
+
+# Progress bars
+tqdm==4.66.1
+
+# Model persistence
+joblib==1.3.2
